@@ -16,13 +16,16 @@
 #include <queue>
 #include <cmath>
 
-#define uint unsigned int
-#define uchar unsigned char
-#define ulong unsigned long
+//#define uint unsigned int
+//#define uchar unsigned char
+//#define ulong unsigned long
 
 #define DEPTH_IPC_LPORT  53007
 #define DEPTH_BCAST_PORT 5103
-#define GH_IPC_LPORT  53007
+#define GH_IPC_LPORT_1  53007
+#define GH_IPC_LPORT_2  53008
+#define GH_IPC_LPORT_3  53009
+#define GH_IPC_LPORT_4  53010
 #define GH_BCAST_PORT 5103
 #define AE_DATA_DIR "/AEData"
 #define TEST_KEY_LEN 12
