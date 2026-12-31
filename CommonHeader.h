@@ -62,7 +62,7 @@ int decToInt(std::string str);
 double decToDouble(std::string str);
 float decToFloat(std::string str);
 
-std::string ucharToHex(uchar num);
+//std::string ucharToHex(uchar num);
 
 typedef struct __socket
 {
